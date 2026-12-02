@@ -1,0 +1,19 @@
+.object {width: 100px; height: 50px; font-size: 5px; display: flex;
+  justify-content: center; align-items: center;}
+
+
+.right {text-align: right; margin-left: auto}
+
+.ear {position: absolute; top: 650px; right: 200px; transform: rotate(15deg)}
+
+.neck{position:absolute; top: 1350px; right:-300px; transform: rotate(40deg)}
+
+.bracelet {text-align: right; margin-left: auto; width: 400px; transform: rotate(320deg)}
+
+.pearl {top: 50px; right: 300px; }
+.pearl2 {top:200px; right: 12px; transform: rotate(-15deg)}
+
+.left {width: 800px}
+.second {width: 500px; margin-left: auto}
+
+.silver {width: 900px; transform: rotate(-15deg)}
